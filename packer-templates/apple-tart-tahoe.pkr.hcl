@@ -101,9 +101,9 @@ locals {
 source "tart-cli" "tart" {
   from_ipsw    = var.ipsw_url
   vm_name      = var.vm_name
-  cpu_count    = 4
-  memory_gb    = 8
-  disk_size_gb = 50
+  cpu_count    = 6
+  memory_gb    = 16
+  disk_size_gb = 120
   ssh_username = "${var.account_userName}"
   ssh_password = "${var.account_password}"
   ssh_timeout  = "180s"
